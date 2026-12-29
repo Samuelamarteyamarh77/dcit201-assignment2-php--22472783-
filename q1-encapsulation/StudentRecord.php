@@ -1,9 +1,6 @@
 <?php
 
-// Name: YOUR FULL NAME
-// Student ID: YOUR STUDENT ID
-// Question 1: Encapsulation
-
+// Samuel Amartey-Amarh 22472783
 declare(strict_types=1);
 
 class StudentRecord

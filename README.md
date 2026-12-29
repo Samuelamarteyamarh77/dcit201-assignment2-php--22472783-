@@ -81,13 +81,48 @@ PHP produces a fatal error because getSku() is declared final in Product. A fina
 Run: `cd q3-polymorphism` then `php index.php`
 
 ### Output
+CHECKOUT PAYMENT METHODS
+------------------------
+Payment Method: MTN Mobile Money
+Amount: GHS 200.00
+Fee: GHS 2.00
+Total: GHS 202.00
+------------------------
+Payment Method: Card ending in 5678
+Amount: GHS 200.00
+Fee: GHS 5.00
+Total: GHS 205.00
+------------------------
+Payment Method: Cash Payment
+Amount: GHS 200.00
+Fee: GHS 0.00
+Total: GHS 200.00
+------------------------
+Payment Method: GCB Bank Transfer
+Amount: GHS 200.00
+Fee: GHS 3.50
+Total: GHS 203.50
+------------------------
+TOTAL FEES: GHS 10.50
+
+TESTING INVALID MOBILE MONEY NUMBER
+Error: Invalid mobile money number.
 
 ### Answer
+
+**1. How does checkout() produce different results for each object?**
+
+Each payment class implements the PaymentMethod interface but calculates its fee differently. The checkout() function calls the same methods, and each object provides its own result. This is polymorphism.
+
+**2. How would you add a gift voucher payment method?**
+
+I would create a new GiftVoucher class that implements the PaymentMethod interface and defines getName() and getFee(). I would not need to change the existing checkout() function or the other payment classes.
 
 ## Question 4: Abstraction
 Run: `cd q4-abstraction` then `php index.php`
 
 ### Output
+
 
 ### Answer
 

@@ -1,9 +1,5 @@
-
 <?php
-
-// Name: YOUR FULL NAME
-// Student ID: YOUR STUDENT ID
-// Question 2: Inheritance
+//Samuel Amartey-Amarh 22472783
 
 declare(strict_types=1);
 

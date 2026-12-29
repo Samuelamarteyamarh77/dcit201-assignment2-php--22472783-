@@ -22,7 +22,7 @@ class Product
         return $this->price;
     }
 
-    final public function getSummary(): string
+    public function getSummary(): string
     {
         return $this->name . " (" . $this->sku . ") - GHS " . number_format($this->price, 2);
     }

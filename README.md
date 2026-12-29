@@ -49,8 +49,33 @@ The studentId is public readonly so it can be viewed but not changed. The scores
 Run: `cd q2-inheritance` then `php index.php`
 
 ### Output
+CAMPUS SHOP PRODUCTS
+--------------------
+Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expiry Date: 2026-01-10
+Milk Powder (FD-002) - GHS 80.00 | Expiry Date: 2027-06-15
+Laptop (EL-001) - GHS 4,500.00 | Warranty: 24 months
+Samsung Phone (SP-001) - GHS 3,000.00 | Warranty: 12 months | Storage: 256GB
+
+EXPIRY CHECK
+bool(true)
+bool(false)
+
+PHONE AFTER 10% DISCOUNT
+Samsung Phone (SP-001) - GHS 2,700.00 | Warranty: 12 months | Storage: 256GB
+
+INHERITANCE CHECK
+bool(true)
+Parent class of SmartPhone: ElectronicItem
 
 ### Answer
+
+**1. Why can SmartPhone use $this->name but not $this->sku?**
+
+The name property is protected, so child classes can access it. The sku property is private, meaning it can only be accessed directly inside the Product class.
+
+**2. What happens when you try to override getSku() in FoodItem?**
+
+PHP produces a fatal error because getSku() is declared final in Product. A final method cannot be overridden by a child class.
 
 ## Question 3: Polymorphism
 Run: `cd q3-polymorphism` then `php index.php`

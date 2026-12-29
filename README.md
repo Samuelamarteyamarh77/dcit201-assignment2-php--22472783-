@@ -1,6 +1,6 @@
 # DCIT 201 Assignment 2
 Samuel Amartey-Amarh 22472783
-REMEMBER REPOSITORY LINK
+https://github.com/Samuelamarteyamarh77/dcit201-assignment2-php--22472783-
 ## Question 1: Encapsulation
 Run: `cd q1-encapsulation` then `php index.php`
 
@@ -122,9 +122,42 @@ I would create a new GiftVoucher class that implements the PaymentMethod interfa
 Run: `cd q4-abstraction` then `php index.php`
 
 ### Output
+CSV REPORT
+----------
+Name,Course,Score
+Samuel,DCIT 201,85
+John,DCIT 203,72
+Mary,DCIT 205,90
+Records: 3
+Generated on 2026-12-29
 
+MARKDOWN REPORT
+---------------
+# Student Lab Scores
+| Name | Course | Score |
+| --- | --- | --- |
+| Samuel | DCIT 201 | 85 |
+| John | DCIT 203 | 72 |
+| Mary | DCIT 205 | 90 |
+Records: 3
+Generated on 2026-12-29
+
+SAVING REPORTS
+output/student_scores.csv
+output/student_scores.md
+
+TESTING ABSTRACT CLASS
+Error: Cannot create an object from an abstract class.
 
 ### Answer
+
+**1. Why is export() final while formatHeader() and formatRow() are abstract?**
+
+The export() method is final to ensure that all exporters follow the same export process. The formatHeader() and formatRow() methods are abstract because each exporter needs its own formatting.
+
+**2. Compare the interface, abstract class and trait.**
+
+The interface defines the methods every exporter must have. The abstract class provides shared properties and methods for the exporters. The trait provides a reusable timestamp method.
 
 ## AI use
 I used claude to understand the assignment requirements, learn PHP concepts and troubleshoot errors.
